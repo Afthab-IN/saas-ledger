@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/hanken-grotesk@6.0.2'
+  - '@fontsource-variable/martian-mono@6.0.3'

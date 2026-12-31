@@ -2,7 +2,7 @@
 
 Every software subscription a clinic group pays for, printed as one long receipt, with the money it can take back printed in red.
 
-**Live demo:** https://saas-ledger.vercel.app
+**Live demo:** https://afthab-saas-ledger.vercel.app
 
 Cedarline Health is a fictional outpatient group with 9 clinics and 162 staff. Every tool, vendor, person and figure in the demo is made up, and the data never leaves your browser.
 
